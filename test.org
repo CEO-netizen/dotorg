@@ -1,0 +1,6 @@
+window "My .ORG App"
+button "Click Me"
+print x;
+window "My App";
+button "Click me";
+label "Welcome";s

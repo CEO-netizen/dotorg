@@ -1,0 +1,3 @@
+window "Example GUI"
+label "Welcome to .ORG GUI!"
+button "Click Me"
